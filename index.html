@@ -1,0 +1,1706 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Галерея древних китайских свитков</title>
+<meta name="description" content="Цифровой музей традиционной китайской живописи и философии: подлинные произведения из открытых музейных коллекций.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='3' fill='%23812f2b'/%3E%3Ctext x='16' y='23' font-size='20' text-anchor='middle' fill='%23f3e9d2'%3E畫%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Noto+Serif+SC:wght@500&family=PT+Serif:wght@400;700&display=swap">
+<style>
+:root{
+  --paper:#eee2c6; --cream:#f7f0de; --silk:#d9c7a0; --ink:#231a13; --brown:#5a4331;
+  --red:#812f2b; --gold:#a8853f;
+  --title:"Cormorant Garamond","PT Serif",Georgia,serif;
+  --body:"PT Serif",Georgia,"Times New Roman",serif;
+  --zh:"Noto Serif SC","Songti SC",SimSun,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{-webkit-text-size-adjust:100%;overflow-x:clip}
+body{margin:0;font:1.0625rem/1.65 var(--body);color:var(--ink);overflow-x:clip;
+  background-color:var(--paper);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .25 0 0 0 0 .12 0 0 0 .13 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+body.locked{overflow:hidden}
+h1,h2,h3,h4{font-family:var(--title);line-height:1.15;margin:1.4em 0 .5em;overflow-wrap:break-word}
+h1{font-size:clamp(2.1rem,5vw,4rem);margin-top:0}
+h2{font-size:clamp(1.6rem,3vw,2.3rem)}
+h3{font-size:1.35rem} h4{font-size:1.12rem;margin-bottom:0;color:var(--brown)}
+h4+p{margin-top:.2em}
+a{color:var(--red);text-underline-offset:.2em}
+img{max-width:100%}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+main:focus{outline:none}
+main{max-width:1440px;margin:auto;padding:clamp(1rem,4vw,3.5rem);min-height:70vh}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;z-index:50;background:var(--cream);padding:.6rem}
+.top{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.6rem clamp(1rem,4vw,3.5rem);background:rgba(247,240,222,.96);border-bottom:1px solid var(--silk)}
+.brand{display:flex;align-items:center;gap:.7rem;color:var(--ink);text-decoration:none;font:700 1.4rem var(--title)}
+#nav{display:flex;gap:.3rem}
+#nav a{color:var(--ink);text-decoration:none;padding:.65rem .8rem;border-bottom:2px solid transparent}
+#nav a:hover,#nav a[aria-current]{border-color:var(--red);color:var(--red)}
+#burger{display:none}
+.seal{display:inline-grid;place-items:center;flex:none;min-width:2.4rem;height:2.4rem;padding:2px;background:var(--red);color:var(--cream);
+  font:500 .95rem/1.05 var(--zh);border-radius:4px 3px 5px 3px;box-shadow:inset 0 0 0 2px var(--red),inset 0 0 0 3px rgba(247,240,222,.7);
+  writing-mode:vertical-rl;transform:rotate(-2deg);letter-spacing:0}
+.seal.big{min-width:4rem;height:4rem;font-size:2.2rem}
+footer{display:flex;gap:1rem;align-items:center;justify-content:center;padding:2rem 1rem calc(2rem + env(safe-area-inset-bottom));border-top:1px solid var(--silk);font-size:.92rem;color:var(--brown)}
+.page{animation:unroll .5s ease both}
+@keyframes unroll{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.reveal.visible{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+<style>
+.btn,#burger,.viewer button{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:.5rem 1.3rem;
+  font:400 1rem var(--body);background:var(--red);color:var(--cream);border:1px solid var(--red);border-radius:2px;text-decoration:none;cursor:pointer}
+.btn.ghost,#burger{background:transparent;color:var(--red)}
+.btn:disabled{opacity:.55;cursor:wait}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.vertical{writing-mode:vertical-rl;font:500 1.6rem/1.2 var(--zh);letter-spacing:.35em;color:var(--brown);border-left:1px solid var(--gold);padding-left:.6rem;margin:0}
+.page-head,.hero-text{display:flex;gap:clamp(1rem,3vw,2.5rem);align-items:flex-start;margin-bottom:2rem}
+.page-head p{max-width:62ch}
+
+/* Свиток: валики, шёлковое обрамление, произведение целиком (без обрезки) */
+.rod{display:block;height:12px;margin:0 -8px;border-radius:6px;background:linear-gradient(#80603f,#2f2015 70%);position:relative;
+  border-left:10px solid var(--gold);border-right:10px solid var(--gold)}
+.mount{display:block;background:var(--silk);padding:14px 12px;border:0;width:100%;box-shadow:inset 0 0 0 1px rgba(90,67,49,.3)}
+.art{display:flex;align-items:center;justify-content:center;aspect-ratio:1;background:var(--cream);overflow:hidden;width:100%}
+.art img{width:100%;height:100%;object-fit:contain;opacity:0;transition:opacity .6s,transform .8s}
+.art.loaded img{opacity:1}
+.shape-vertical .art{aspect-ratio:3/4}
+.shape-wide .art{aspect-ratio:4/3}
+.shape-panorama .art{aspect-ratio:2/1}
+.art-wait,.art-missing{font-size:.9rem;color:var(--brown);text-align:center;padding:1rem}
+.art-missing b{display:block;font:500 1.5rem var(--zh);margin-bottom:.4rem;color:var(--red)}
+@media (hover:hover){.card a:hover img{transform:scale(1.045)}.card a:hover .label-title{color:var(--red)}}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:2.8rem 2.2rem;align-items:start;padding:0 8px}
+.card{min-width:0}
+.card a{display:block;text-decoration:none;color:inherit}
+.label{display:flex;flex-direction:column;padding:.9rem .2rem 0;text-align:center}
+.label-title{font:700 1.3rem/1.2 var(--title)}
+.label-zh{font-family:var(--zh);color:var(--red);margin:.25rem 0}
+.label-meta{font-size:.92rem;color:var(--brown)}
+
+.hero{margin-bottom:3rem}
+.hero-text p{max-width:52ch}
+.hero-scroll{margin:0}
+.hero-scroll figcaption{text-align:center;font-size:.9rem;color:var(--brown);margin-top:.8rem}
+.handscroll{display:flex;align-items:stretch}
+.handscroll .knob{width:20px;flex:none;border-radius:10px;background:linear-gradient(90deg,#2f2015,#80603f 45%,#2f2015);border-top:12px solid var(--gold);border-bottom:12px solid var(--gold)}
+.handscroll .mount{padding:26px 18px;min-width:0;animation:open 1.4s cubic-bezier(.2,.7,.2,1) both}
+.handscroll .art{aspect-ratio:auto;height:clamp(180px,32vh,380px)}
+@keyframes open{from{clip-path:inset(0 0 0 100%)}to{clip-path:inset(0)}}
+.narrow-only{display:none}
+.intro{display:flex;gap:1.5rem;align-items:flex-start;max-width:800px;margin:3rem auto}
+.intro h2{margin-top:0}
+.halls{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:3.5rem}
+.halls a{display:flex;flex-direction:column;align-items:center;padding:1.4rem .5rem;border:1px solid var(--gold);text-decoration:none;background:rgba(247,240,222,.6)}
+.halls b{font:500 1.8rem var(--zh);color:var(--ink)}
+
+.filters{margin-bottom:1rem}
+.filters label{display:block;font-size:.9rem;color:var(--brown);min-width:0}
+input,select{display:block;width:100%;min-height:48px;padding:.5rem .8rem;font:1rem var(--body);color:var(--ink);background:var(--cream);border:1px solid var(--gold);border-radius:2px;margin-top:.25rem}
+.search{max-width:560px}
+summary{min-height:48px;display:flex;align-items:center;gap:.5rem;cursor:pointer;color:var(--red)}
+summary::before{content:"＋"}details[open] summary::before{content:"－"}
+.filter-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr)) auto;gap:1rem;align-items:end}
+.hint{font-size:.9rem;color:var(--brown);font-style:italic}
+.count{margin:1rem 0 1.5rem}
+.empty{grid-column:1/-1;text-align:center;padding:3rem 1rem}
+.note{border-left:3px solid var(--red);padding:.2rem 0 .2rem .8rem;font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:.5rem}
+.tags a{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .9rem;border:1px solid var(--gold);text-decoration:none;background:var(--cream)}
+.links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem}
+.links a{display:inline-block;padding:.5rem 0}
+
+.work-head{text-align:center;margin:1.5rem 0}
+.work-view{margin:0 auto 2rem;max-width:760px;padding:0 8px}
+.work-view.shape-panorama,.work-view.shape-wide{max-width:1200px}
+.work-view .mount{cursor:zoom-in;padding:26px 18px}
+.work-view .art{aspect-ratio:auto;height:min(68vh,720px)}
+.work-view.shape-panorama .art{height:min(52vh,480px)}
+.work-view figcaption{display:flex;justify-content:center;flex-wrap:wrap;gap:.8rem;margin-top:1rem}
+.columns{display:grid;grid-template-columns:1fr 1fr;gap:3rem}
+dl{display:grid;grid-template-columns:minmax(0,11rem) minmax(0,1fr);gap:.55rem 1rem;margin:0}
+dt{color:var(--brown);font-style:italic}dd{margin:0;border-bottom:1px solid var(--silk);padding-bottom:.4rem}
+.meaning>div{display:flex;gap:1.2rem;padding:1.4rem;margin-bottom:1rem;background:rgba(247,240,222,.75);border:1px solid var(--silk)}
+.meaning .reading{border-style:dashed;border-color:var(--gold)}
+.meaning h3{margin-top:0}
+.pager{display:flex;justify-content:space-between;gap:1rem;margin-top:2.5rem}
+.pager a{padding:.8rem 0;max-width:48%}
+
+.artists{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,420px),1fr));gap:1.5rem}
+.artist{display:flex;gap:1.3rem;background:rgba(247,240,222,.75);border-top:6px solid var(--brown);border-bottom:6px solid var(--brown);padding:1.4rem;scroll-margin-top:90px;min-width:0}
+.artist>div{min-width:0}.artist h3{margin-top:0}.artist .vertical{align-self:flex-start;color:var(--red)}
+.school,#p-painting{scroll-margin-top:90px;margin-bottom:4rem}
+.school h2{display:flex;align-items:center;gap:.8rem}
+.school .grid{margin-top:1rem}
+.idea{display:grid;grid-template-columns:1fr minmax(0,420px);gap:2.5rem;align-items:center;padding:2rem 8px;border-top:1px solid var(--silk)}
+.idea-zh{font:500 3.2rem var(--zh);color:var(--red)}
+.timeline{list-style:none;padding:0 0 0 1.5rem;margin:0;border-left:2px solid var(--gold)}
+.timeline li{position:relative;padding-bottom:3rem}
+.timeline li::before{content:"";position:absolute;left:calc(-1.5rem - 8px);top:.55rem;width:14px;height:14px;background:var(--red);transform:rotate(45deg)}
+.timeline h2{margin:.2rem 0 .6rem}.years{margin:0;color:var(--red);font-weight:700}
+.check{columns:2 300px;list-style:none;padding:0}.check .bad{color:var(--red)}
+.sources li{margin-bottom:.6rem;overflow-wrap:anywhere}
+
+.viewer{position:fixed;inset:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#17110c;color:var(--cream)}
+.viewer[open]{display:flex;flex-direction:column}
+.viewer-bar{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.5rem 1rem;padding-top:max(.5rem,env(safe-area-inset-top))}
+.viewer-title{font:500 1.2rem var(--title);min-width:0}
+.viewer-stage{flex:1;min-height:0;position:relative;overflow:hidden;touch-action:none;cursor:grab}
+.viewer-stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none}
+.viewer-status{position:absolute;left:0;right:0;bottom:.3rem;text-align:center;z-index:1;margin:0;text-shadow:0 0 6px #000}
+.viewer-tools{display:flex;justify-content:center;gap:.8rem;padding:.7rem;padding-bottom:max(.7rem,env(safe-area-inset-bottom))}
+.viewer button{background:transparent;color:var(--cream);border-color:var(--gold);min-width:48px}
+@media (min-width:1024px){#burger{display:none}}
+</style>
+<style>
+/* Широкий экран: горизонтальные свитки занимают два места в галерейной сетке */
+@media (min-width:1000px){ #results .shape-panorama{grid-column:span 2} #results{grid-auto-flow:dense} }
+
+/* Планшет */
+@media (max-width:1023px){
+  #burger{display:inline-flex}
+  #nav{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:var(--cream);border-bottom:3px solid var(--red);max-height:calc(100dvh - 70px);overflow-y:auto}
+  #nav.open{display:flex}
+  #nav a{min-height:52px;padding:.8rem 1.5rem;font-size:1.15rem}
+  .columns,.idea{grid-template-columns:1fr}
+  .idea .card{max-width:440px;width:100%;justify-self:center}
+}
+@media (max-width:759px){
+  .filter-row{grid-template-columns:1fr}
+  .halls{grid-template-columns:1fr 1fr}
+}
+/* Два свитка в ряд на широких телефонах и малых планшетах */
+@media (min-width:520px) and (max-width:759px){ .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem 1.4rem} }
+
+/* Телефон: отдельная композиция — вертикальный свиток на первом экране */
+@media (max-width:640px){
+  .wide-only{display:none}
+  .narrow-only{display:block;padding:0 22px;max-width:380px;margin:0 auto}
+  .narrow-only .art{aspect-ratio:3/4;max-height:62vh}
+  .vertical{font-size:1.15rem}
+  .hero-text{flex-direction:row;gap:1rem}
+  .hero-text .actions .btn{flex:1 1 100%}
+  .grid{gap:2.4rem}
+  dl{grid-template-columns:1fr;gap:.1rem}
+  dd{margin-bottom:.7rem}
+  .meaning>div{flex-direction:column;padding:1.1rem}
+  .artist{flex-direction:column;padding:1.1rem}
+  .artist .vertical{writing-mode:horizontal-tb;border:0;padding:0}
+  .intro{flex-direction:column}
+  .work-view .art,.work-view.shape-panorama .art{height:auto;min-height:220px}
+  .work-view .art img{height:auto;max-height:75vh}
+  .work-view figcaption .btn{width:100%}
+  .pager{flex-direction:column}.pager a{max-width:none}
+  .brand{font-size:1.2rem}
+}
+/* Телефон в горизонтальном положении */
+@media (max-height:500px){ .top{position:static} .work-view .art{height:80vh} }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+<header class="top">
+  <a class="brand" href="#/"><span class="seal" lang="zh" aria-hidden="true">畫館</span><span>Галерея свитков</span></a>
+  <button id="burger" aria-expanded="false" aria-controls="nav">Меню</button>
+  <nav id="nav" aria-label="Разделы музея">
+    <a href="#/" data-page="home">Главная</a>
+    <a href="#/gallery" data-page="gallery">Галерея</a>
+    <a href="#/artists" data-page="artists">Художники</a>
+    <a href="#/philosophy" data-page="philosophy">Философия</a>
+    <a href="#/history" data-page="history">История</a>
+    <a href="#/about" data-page="about">О проекте</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1"><noscript>Для работы музея включите JavaScript.</noscript></main>
+<footer><span class="seal" lang="zh" aria-hidden="true">觀</span><p>Изображения: Cleveland Museum of Art (CC0) и The Metropolitan Museum of Art (Open Access). Учебный проект.</p></footer>
+<script>
+window.Museum = window.Museum || {};
+Museum.artworks = [
+ {
+  "id": "met-39901",
+  "museum": "met",
+  "apiId": "39901",
+  "accession": "1977.78",
+  "sourceUrl": "https://www.metmuseum.org/art/collection/search/39901",
+  "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP153705.jpg",
+  "imageFull": "https://images.metmuseum.org/CRDImages/as/original/DP153705.jpg",
+  "license": "Public Domain (Met Open Access, CC0)",
+  "urlSource": "Met Collection API",
+  "title": "«Белый, сияющий в ночи»",
+  "original": "照夜白圖",
+  "english": "Night-Shining White",
+  "artistId": "han-gan",
+  "artist": "Хань Гань",
+  "life": "работал около 742–756 гг.",
+  "date": "около 750 г.",
+  "year": 750,
+  "era": "tang",
+  "medium": "Свиток-рукава (горизонтальный), тушь на бумаге",
+  "size": "30,8 × 34 см (изображение)",
+  "shape": "square",
+  "themes": [
+   "animals"
+  ],
+  "philosophy": [
+   "confucianism",
+   "yinyang"
+  ],
+  "seen": "Любимый боевой конь императора Сюань-цзуна (правил в 712–756 гг.), привязанный к столбу.",
+  "details": "Вздыбленная грива, широко раскрытый глаз, раздутые ноздри и перебирающие копыта противопоставлены неподвижному столбу. Поля и свиток покрыты печатями и надписями владельцев разных веков.",
+  "symbols": "Конь в китайской культуре часто служил образом силы, государства и талантливого человека.",
+  "fact": "Каталог музея Метрополитен связывает работу с Хань Ганем и называет изображённого коня любимцем императора Сюань-цзуна.",
+  "ideas": "Напряжение между порывом и ограничением.",
+  "link": "Можно читать как пару инь и ян (неподвижное и движущееся) или как конфуцианскую тему способности, поставленной на службу. Это прочтения наших дней.",
+  "nature": "Природная энергия показана внутри созданного человеком порядка: пейзажа нет, есть только животное и привязь.",
+  "today": "Образ свободы, которая рвётся из любых рамок."
+ },
+ {
+  "id": "met-39668",
+  "museum": "met",
+  "apiId": "39668",
+  "accession": "1981.276",
+  "sourceUrl": "https://www.metmuseum.org/art/collection/search/39668",
+  "image": null,
+  "imageFull": null,
+  "license": "Public Domain (Met Open Access, CC0)",
+  "urlSource": "URL запрашивается из Met API при открытии сайта",
+  "title": "«Старые деревья, ровная даль»",
+  "original": "樹色平遠圖",
+  "english": "Old Trees, Level Distance",
+  "artistId": "guo-xi",
+  "artist": "Го Си",
+  "life": "около 1000 — около 1090 гг.",
+  "date": "около 1080 г.",
+  "year": 1080,
+  "era": "nsong",
+  "medium": "Горизонтальный свиток, тушь и краски на шёлке",
+  "size": "35,6 × 104,4 см (изображение)",
+  "shape": "wide",
+  "themes": [
+   "landscape",
+   "human"
+  ],
+  "philosophy": [
+   "daoism"
+  ],
+  "seen": "Осенняя речная равнина: причудливые старые деревья на переднем плане, лодки, путники и далёкие горы, тающие в дымке.",
+  "details": "Крупные узловатые деревья рядом с маленькими фигурами людей; мягкие размывы, которые уводят взгляд вдаль.",
+  "symbols": "«Ровная даль» (пинъюань) — один из трёх способов построения пространства, описанных в трактате, связанном с именем Го Си.",
+  "fact": "Го Си был придворным пейзажистом при императоре Шэнь-цзуне; его суждения о живописи записал сын, Го Сы («Возвышенный смысл лесов и потоков»).",
+  "ideas": "Изменчивость природы и спокойное созерцание дали.",
+  "link": "Дымка и незаписанные участки созвучны даосскому вниманию к пустоте и переменам.",
+  "nature": "Люди малы и не господствуют над пейзажем, а включены в него.",
+  "today": "Приглашение замедлиться и смотреть дальше ближайшего плана."
+ },
+ {
+  "id": "met-39895",
+  "museum": "met",
+  "apiId": "39895",
+  "accession": "1996.479a–c",
+  "sourceUrl": "https://www.metmuseum.org/art/collection/search/39895",
+  "image": null,
+  "imageFull": null,
+  "license": "Public Domain (Met Open Access, CC0)",
+  "urlSource": "URL запрашивается из Met API при открытии сайта",
+  "title": "«Канон сыновней почтительности» (иллюстрации)",
+  "original": "孝經圖",
+  "english": "The Classic of Filial Piety",
+  "artistId": "li-gonglin",
+  "artist": "Ли Гунлинь",
+  "life": "около 1041–1106 гг.",
+  "date": "около 1085 г.",
+  "year": 1085,
+  "era": "nsong",
+  "medium": "Горизонтальный свиток, тушь и краски на шёлке",
+  "size": "21,9 × 475,6 см",
+  "shape": "panorama",
+  "themes": [
+   "history",
+   "human"
+  ],
+  "philosophy": [
+   "confucianism"
+  ],
+  "seen": "Сцены, иллюстрирующие главы «Сяо цзина» — конфуцианского текста о сыновней почтительности, вместе с самим текстом.",
+  "details": "Чередование изображения и письма; сдержанная линия, внимание к жестам и поклонам.",
+  "symbols": "Позы и расположение фигур выражают порядок отношений: старший и младший, правитель и подданный.",
+  "fact": "Сюжет прямо взят из конфуцианского канона — это связь, подтверждённая самим текстом произведения.",
+  "ideas": "Почтение к родителям как основа нравственного и государственного порядка.",
+  "link": "Прямая конфуцианская тема.",
+  "nature": "Главное здесь — отношения между людьми; природа отступает на второй план.",
+  "today": "Повод подумать, из каких повседневных поступков складывается уважение."
+ },
+ {
+  "id": "cma-1953-126",
+  "museum": "cma",
+  "apiId": "1953.126",
+  "accession": "1953.126",
+  "sourceUrl": "https://clevelandart.org/art/1953.126",
+  "image": "https://openaccess-cdn.clevelandart.org/1953.126/1953.126_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1953.126/1953.126_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Потоки и горы без конца»",
+  "original": "溪山無盡圖",
+  "english": "Streams and Mountains without End",
+  "artistId": null,
+  "artist": "Неизвестный художник",
+  "life": "—",
+  "date": "1100–1150 гг.",
+  "year": 1125,
+  "era": "nsong",
+  "medium": "Горизонтальный свиток, тушь и лёгкие краски на шёлке",
+  "size": "35,1 × 213 см (изображение)",
+  "shape": "panorama",
+  "themes": [
+   "landscape",
+   "human"
+  ],
+  "philosophy": [
+   "daoism",
+   "yinyang"
+  ],
+  "seen": "Непрерывная панорама гор и вод, по которой можно «путешествовать», разворачивая свиток.",
+  "details": "Павильоны, селения и занятия людей вдали; чередование массивов гор и открытой воды. Свиток сопровождают колофоны и печати, самые ранние колофоны датированы 1205 г.",
+  "symbols": "Гора и вода (шаньшуй) — само китайское название пейзажа; их часто понимают как пару устойчивого и текучего.",
+  "fact": "Музей описывает свиток как вершину развития монументального пейзажа северосунской традиции; имя автора неизвестно.",
+  "ideas": "Путь как главный сюжет: у ландшафта нет единственной точки обзора.",
+  "link": "Образ непрерывного пути перекликается с понятием Дао; прямых свидетельств о замысле автора нет.",
+  "nature": "Человек — странник и житель внутри огромного мира.",
+  "today": "Опыт медленного чтения изображения, противоположный мгновенному взгляду."
+ },
+ {
+  "id": "cma-1933-220",
+  "museum": "cma",
+  "apiId": "1933.220",
+  "accession": "1933.220",
+  "sourceUrl": "https://clevelandart.org/art/1933.220",
+  "image": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1933.220/1933.220_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Облачные горы»",
+  "original": "雲山圖",
+  "english": "Cloudy Mountains",
+  "artistId": "mi-youren",
+  "artist": "Ми Южэнь",
+  "life": "1072–1151",
+  "date": "1130 г.",
+  "year": 1130,
+  "era": "ssong",
+  "medium": "Горизонтальный свиток, тушь и краски на шёлке",
+  "size": "43,7 × 192,6 см (изображение)",
+  "shape": "panorama",
+  "themes": [
+   "landscape"
+  ],
+  "philosophy": [
+   "daoism",
+   "yinyang"
+  ],
+  "seen": "Влажный речной пейзаж, горы в облаках и тумане.",
+  "details": "Форма гор набрана накоплением влажных точек туши; туман остаётся почти нетронутой поверхностью.",
+  "symbols": "Облака соединяют гору и воду, видимое и скрытое.",
+  "fact": "По данным музея, в 1130 г., бежав на юг после падения Северной Сун, художник подарил свиток хозяину дома в Синьчане в благодарность за приют.",
+  "ideas": "Переменчивость и мягкость природы.",
+  "link": "Туман и пустота легко связываются с даосским представлением о рождении форм из бесформенного — это интерпретация.",
+  "nature": "Природа передана как дыхание и влага, а не как набор предметов.",
+  "today": "Образ покоя, созданный во время бедствий."
+ },
+ {
+  "id": "met-40051",
+  "museum": "met",
+  "apiId": "40051",
+  "accession": "1973.120.2",
+  "sourceUrl": "https://www.metmuseum.org/art/collection/search/40051",
+  "image": null,
+  "imageFull": null,
+  "license": "Public Domain (Met Open Access, CC0)",
+  "urlSource": "URL запрашивается из Met API при открытии сайта",
+  "title": "«Вэнь-гун из Цзинь возвращает своё государство»",
+  "original": "晉文公復國圖",
+  "english": "Duke Wen of Jin Recovering His State",
+  "artistId": "li-tang",
+  "artist": "Приписывается Ли Тану",
+  "life": "около 1070-х — около 1150-х гг.",
+  "date": "середина XII в.",
+  "year": 1150,
+  "era": "ssong",
+  "medium": "Горизонтальный свиток, тушь и краски на шёлке",
+  "size": "29,4 × 828 см (изображение)",
+  "shape": "panorama",
+  "themes": [
+   "history",
+   "human"
+  ],
+  "philosophy": [
+   "confucianism"
+  ],
+  "seen": "Эпизоды скитаний царевича Чунъэра, который после долгого изгнания вернулся и стал правителем Цзинь.",
+  "details": "Повествование идёт справа налево: сцены разделены и сопровождаются текстом; повозки, кони, церемонии приёма.",
+  "symbols": "История добродетельного изгнанника — пример законного восстановления власти.",
+  "fact": "Музей относит живопись к «приписываемым» Ли Тану, а каллиграфию — к приписываемой императору Гао-цзуну.",
+  "ideas": "Верность, терпение, достойное правление.",
+  "link": "Конфуцианская тема нравственного права на власть. Связь сюжета с положением двора Южной Сун обсуждается исследователями.",
+  "nature": "Пейзаж служит сценой для человеческой истории.",
+  "today": "Рассказ о том, как пережить поражение и не потерять достоинства."
+ },
+ {
+  "id": "cma-1997-88",
+  "museum": "cma",
+  "apiId": "1997.88",
+  "accession": "1997.88",
+  "sourceUrl": "https://clevelandart.org/art/1997.88",
+  "image": "https://openaccess-cdn.clevelandart.org/1997.88/1997.88_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1997.88/1997.88_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Созерцание оленя у ручья в тени сосны»",
+  "original": "松溪觀鹿圖",
+  "english": "Watching the Deer by a Pine Shaded Stream",
+  "artistId": "ma-yuan",
+  "artist": "Ма Юань",
+  "life": "около 1150 — после 1255",
+  "date": "период Южной Сун (1127–1279)",
+  "year": 1200,
+  "era": "ssong",
+  "medium": "Альбомный лист, тушь и лёгкие краски на шёлке",
+  "size": "33,7 × 39,3 см",
+  "shape": "square",
+  "themes": [
+   "human",
+   "animals",
+   "landscape"
+  ],
+  "philosophy": [
+   "daoism"
+  ],
+  "seen": "Согласно названию — человек, наблюдающий за оленем у ручья под сосной.",
+  "details": "Обратите внимание на соотношение занятой и свободной части листа и на направление взгляда.",
+  "symbols": "Сосна — традиционный знак стойкости и долголетия; олень связывался с долголетием и миром отшельников.",
+  "fact": "Каталог музея называет автором Ма Юаня.",
+  "ideas": "Тихое присутствие рядом с живым существом.",
+  "link": "Мотив уединения среди природы близок даосскому идеалу.",
+  "nature": "Человек не охотится и не вмешивается, а смотрит.",
+  "today": "Напоминание о внимании без желания обладать."
+ },
+ {
+  "id": "cma-1997-89",
+  "museum": "cma",
+  "apiId": "1997.89",
+  "accession": "1997.89",
+  "sourceUrl": "https://clevelandart.org/art/1997.89",
+  "image": "https://openaccess-cdn.clevelandart.org/1997.89/1997.89_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1997.89/1997.89_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Вино под луной»",
+  "original": "舉杯邀月圖",
+  "english": "Drinking in the Moonlight",
+  "artistId": "ma-yuan",
+  "artist": "Приписывается Ма Юаню",
+  "life": "около 1150 — после 1255",
+  "date": "конец XII — начало XIII в.",
+  "year": 1200,
+  "era": "ssong",
+  "medium": "Альбомный лист, тушь на шёлке",
+  "size": "24,5 × 25 см",
+  "shape": "square",
+  "themes": [
+   "human",
+   "landscape"
+  ],
+  "philosophy": [
+   "daoism"
+  ],
+  "seen": "Захмелевший господин полулежит с чашей вина под полной луной среди скал.",
+  "details": "Каменный стол с тушью, бумагой и кистью; луна в обрамлении уступов.",
+  "symbols": "Название отсылает к поэтическому образу приглашения луны разделить вино.",
+  "fact": "Музей отмечает: связь с Ма Юанем стилистическая, а манера письма ближе к его сыну Ма Линю. Предполагается, что изображено место «Лунная скала» близ дворца в Ханчжоу.",
+  "ideas": "Свобода и уединённая радость.",
+  "link": "Образ вольного отдыха перекликается с даосской и поэтической традицией.",
+  "nature": "Луна выступает почти собеседником человека.",
+  "today": "О праве на паузу и на общение с миром без спешки."
+ },
+ {
+  "id": "met-36005",
+  "museum": "met",
+  "apiId": "36005",
+  "accession": "13.100.102",
+  "sourceUrl": "https://www.metmuseum.org/art/collection/search/36005",
+  "image": null,
+  "imageFull": null,
+  "license": "Public Domain (Met Open Access, CC0)",
+  "urlSource": "URL запрашивается из Met API при открытии сайта",
+  "title": "«Горный рынок, проясняющаяся дымка»",
+  "original": "山市晴嵐圖",
+  "english": "Mountain Market, Clearing Mist",
+  "artistId": "xia-gui",
+  "artist": "Ся Гуй",
+  "life": "работал около 1195–1230 гг.",
+  "date": "начало XIII в.",
+  "year": 1210,
+  "era": "ssong",
+  "medium": "Альбомный лист, тушь на шёлке",
+  "size": "24,8 × 21,3 см",
+  "shape": "vertical",
+  "themes": [
+   "landscape",
+   "human"
+  ],
+  "philosophy": [
+   "daoism",
+   "buddhism"
+  ],
+  "seen": "Горное селение, едва проступающее сквозь рассеивающийся туман.",
+  "details": "Немногие точные удары кисти и большие светлые участки: многое лишь подсказано.",
+  "symbols": "Тема входит в цикл «Восемь видов рек Сяо и Сян», популярный в поэзии и живописи.",
+  "fact": "Название соответствует одному из традиционных «Восьми видов».",
+  "ideas": "Мимолётность состояния природы.",
+  "link": "Лаконизм часто сближают с эстетикой чань; документального подтверждения намерений художника нет.",
+  "nature": "Дома и путники почти растворены в воздухе.",
+  "today": "Показывает, как мало нужно, чтобы вообразить целый мир."
+ },
+ {
+  "id": "cma-1963-582",
+  "museum": "cma",
+  "apiId": "1963.582",
+  "accession": "1963.582",
+  "sourceUrl": "https://clevelandart.org/art/1963.582",
+  "image": "https://openaccess-cdn.clevelandart.org/1963.582/1963.582_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1963.582/1963.582_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Разносчик мелочей»",
+  "original": "嬰戲貨郎圖",
+  "english": "The Knickknack Peddler",
+  "artistId": "li-song",
+  "artist": "Ли Сун",
+  "life": "работал около 1190–1230 гг.",
+  "date": "1212 г.",
+  "year": 1212,
+  "era": "ssong",
+  "medium": "Альбомный лист, тушь и краски на шёлке",
+  "size": "24,1 × 26 см",
+  "shape": "square",
+  "themes": [
+   "daily",
+   "human"
+  ],
+  "philosophy": [
+   "confucianism"
+  ],
+  "seen": "Дети бьют змею палкой и камнем, а разносчик спешит к ним, оставив товар.",
+  "details": "Множество мелких товаров, выписанных тончайшей кистью; по замечанию музея, у верха левой корзины есть перевёрнутый череп.",
+  "symbols": "Дети в китайском искусстве часто связаны с пожеланием потомства.",
+  "fact": "Надпись художника датирует лист 1212 г. Музей допускает, что сцена намекает на смерть сыновей императора Нин-цзуна.",
+  "ideas": "Забота взрослого о беззащитных.",
+  "link": "Тема ответственности и продолжения рода близка конфуцианским ценностям — интерпретация.",
+  "nature": "Опасность (змея) вторгается в повседневную жизнь.",
+  "today": "Живой снимок быта восьмивековой давности."
+ },
+ {
+  "id": "cma-1952-285",
+  "museum": "cma",
+  "apiId": "1952.285",
+  "accession": "1952.285",
+  "sourceUrl": "https://clevelandart.org/art/1952.285",
+  "image": "https://openaccess-cdn.clevelandart.org/1952.285/1952.285_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1952.285/1952.285_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Пейзаж с летящими гусями»",
+  "original": "春郊回雁圖",
+  "english": "Landscape with Flying Geese",
+  "artistId": "ma-lin",
+  "artist": "Ма Линь",
+  "life": "около 1185 — после 1260",
+  "date": "середина XIII в.",
+  "year": 1250,
+  "era": "ssong",
+  "medium": "Альбомный лист, тушь и лёгкие краски на шёлке",
+  "size": "25,5 × 26,5 см",
+  "shape": "square",
+  "themes": [
+   "landscape",
+   "human",
+   "animals"
+  ],
+  "philosophy": [
+   "daoism",
+   "yinyang"
+  ],
+  "seen": "Одинокий путник с посохом идёт извилистой тропой у воды; вдали над горами летят гуси.",
+  "details": "Основные предметы собраны в правом нижнем углу; посох направляет взгляд к птицам. Подпись «臣馬麟» — «Ваш слуга Ма Линь».",
+  "symbols": "Возвращающиеся гуси — знак весны и смены сезонов.",
+  "fact": "Музей связывает сцену с весной в Цзяннани и поэтическими строками о гусях.",
+  "ideas": "Цикличность времени.",
+  "link": "Большая пустота позволяет увидеть равновесие заполненного и свободного.",
+  "nature": "Человек отзывается на перемену сезона взглядом и шагом.",
+  "today": "Ощущение ожидания и открытого пространства."
+ },
+ {
+  "id": "cma-1961-421",
+  "museum": "cma",
+  "apiId": "1961.421",
+  "accession": "1961.421",
+  "sourceUrl": "https://clevelandart.org/art/1961.421",
+  "image": "https://openaccess-cdn.clevelandart.org/1961.421/1961.421_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1961.421/1961.421_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Учёный, лёжа созерцающий облака»",
+  "original": "坐看雲起圖",
+  "english": "Scholar Reclining and Watching Rising Clouds",
+  "artistId": "ma-lin",
+  "artist": "Ма Линь",
+  "life": "около 1185 — после 1260",
+  "date": "около 1256 г.",
+  "year": 1256,
+  "era": "ssong",
+  "medium": "Альбомный лист, тушь на шёлке",
+  "size": "25,1 × 25,3 см",
+  "shape": "square",
+  "themes": [
+   "human",
+   "landscape"
+  ],
+  "philosophy": [
+   "buddhism",
+   "daoism"
+  ],
+  "seen": "Учёный полулежит у воды возле большого камня; за пустым средним планом виднеется гора.",
+  "details": "Скупая тушь и тонко градуированные размывы. Лист был связан с каллиграфией императора Ли-цзуна.",
+  "symbols": "Картина отвечает на строки поэта Ван Вэя: дойти туда, где кончается вода, и сидеть, глядя, как поднимаются облака.",
+  "fact": "Стихи и живопись — свидетельство сотрудничества императора и придворного художника; музей отмечает влияние чаньской эстетики.",
+  "ideas": "Принятие перемен и недеятельное созерцание.",
+  "link": "Влияние чань указано музеем; мотив «следовать течению» близок и даосизму.",
+  "nature": "Конец пути по воде становится началом созерцания неба.",
+  "today": "Тупик может оказаться местом, откуда видно новое."
+ },
+ {
+  "id": "cma-1958-427-1",
+  "museum": "cma",
+  "apiId": "1958.427.1",
+  "accession": "1958.427.1",
+  "sourceUrl": "https://clevelandart.org/art/1958.427.1",
+  "image": "https://openaccess-cdn.clevelandart.org/1958.427.1/1958.427.1_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1958.427.1/1958.427.1_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Дракон»",
+  "original": "龍圖",
+  "english": "Dragon",
+  "artistId": "muqi",
+  "artist": "Фачан Муци",
+  "life": "1220–1280",
+  "date": "около 1250–1279 гг.",
+  "year": 1260,
+  "era": "ssong",
+  "medium": "Вертикальный свиток, тушь на шёлке",
+  "size": "125,2 × 57,2 см",
+  "shape": "vertical",
+  "themes": [
+   "animals",
+   "religion"
+  ],
+  "philosophy": [
+   "buddhism",
+   "yinyang",
+   "daoism"
+  ],
+  "seen": "Голова дракона выступает из волн и тумана; тело извивается, наполовину скрытое.",
+  "details": "Светящаяся голова на фоне тёмных масс; слоистые волны. Шёлк со временем потемнел.",
+  "symbols": "По объяснению музея, пара «дракон и тигр» связана с идеей инь и ян — противоположных и дополняющих сил.",
+  "fact": "Муци был чаньским монахом. По мнению музея, свитки, вероятно, висели по сторонам центрального образа, например бодхисаттвы Гуаньинь.",
+  "ideas": "Скрытая сила, взаимодополнение противоположностей.",
+  "link": "Чаньский буддийский контекст в сочетании с древней космологией инь-ян.",
+  "nature": "Природная стихия показана как живая энергия.",
+  "today": "Не всё важное видно целиком."
+ },
+ {
+  "id": "cma-1958-427-2",
+  "museum": "cma",
+  "apiId": "1958.427.2",
+  "accession": "1958.427.2",
+  "sourceUrl": "https://clevelandart.org/art/1958.427.2",
+  "image": "https://openaccess-cdn.clevelandart.org/1958.427.2/1958.427.2_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1958.427.2/1958.427.2_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Тигр»",
+  "original": "虎圖",
+  "english": "Tiger",
+  "artistId": "muqi",
+  "artist": "Фачан Муци",
+  "life": "1220–1280",
+  "date": "около 1250–1279 гг.",
+  "year": 1261,
+  "era": "ssong",
+  "medium": "Вертикальный свиток, тушь и лёгкие краски на шёлке",
+  "size": "125,2 × 57,2 см",
+  "shape": "vertical",
+  "themes": [
+   "animals",
+   "religion"
+  ],
+  "philosophy": [
+   "buddhism",
+   "yinyang"
+  ],
+  "seen": "Крупным планом тигр, склонивший голову, чтобы лизнуть лапу; хвост свёрнут впереди.",
+  "details": "Массивность тела противопоставлена змеевидному дракону парного свитка; красноватый тон языка и носа поблёк.",
+  "symbols": "Тигр образует пару с драконом: два начала, действующие вместе.",
+  "fact": "Парный свиток к «Дракону»; свитки ценились и собирались в Японии.",
+  "ideas": "Равновесие покоя и скрытой мощи.",
+  "link": "Чань и инь-ян.",
+  "nature": "Хищник показан в обыденном, спокойном движении.",
+  "today": "Сила не обязательно проявляется в нападении."
+ },
+ {
+  "id": "cma-1963-515",
+  "museum": "cma",
+  "apiId": "1963.515",
+  "accession": "1963.515",
+  "sourceUrl": "https://clevelandart.org/art/1963.515",
+  "image": "https://openaccess-cdn.clevelandart.org/1963.515/1963.515_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1963.515/1963.515_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Бамбук, камни и уединённые орхидеи»",
+  "original": "竹石幽蘭圖",
+  "english": "Bamboo, Rocks, and Lonely Orchids",
+  "artistId": "zhao-mengfu",
+  "artist": "Чжао Мэнфу",
+  "life": "1254–1322",
+  "date": "период Юань (1271–1368)",
+  "year": 1300,
+  "era": "yuan",
+  "medium": "Горизонтальный свиток, тушь на бумаге",
+  "size": "50,9 × 147,8 см (изображение)",
+  "shape": "panorama",
+  "themes": [
+   "plants"
+  ],
+  "philosophy": [
+   "confucianism"
+  ],
+  "seen": "Бамбук, скалы и дикие орхидеи, написанные одной тушью.",
+  "details": "Сухие штрихи «летящего белого» (фэйбай) в камнях; быстрые каллиграфические линии бамбука и орхидей.",
+  "symbols": "Бамбук гнётся, но не ломается — стойкость и верность; орхидея в тени — скромность и учёность; камни — горы в миниатюре.",
+  "fact": "Надпись сообщает, что свиток написан для человека по имени Шаньфу.",
+  "ideas": "Добродетели благородного мужа.",
+  "link": "Эти мотивы связаны с идеалом учёного-чиновника конфуцианской культуры.",
+  "nature": "Растения становятся образами человеческих качеств.",
+  "today": "Характер можно показать без портрета."
+ },
+ {
+  "id": "cma-1978-66",
+  "museum": "cma",
+  "apiId": "1978.66",
+  "accession": "1978.66",
+  "sourceUrl": "https://clevelandart.org/art/1978.66",
+  "image": "https://openaccess-cdn.clevelandart.org/1978.66/1978.66_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1978.66/1978.66_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Речная деревня: радость рыбаков»",
+  "original": "江村漁樂圖",
+  "english": "River Village: Fisherman’s Joy",
+  "artistId": "zhao-mengfu",
+  "artist": "Чжао Мэнфу",
+  "life": "1254–1322",
+  "date": "около 1302–1303 гг.",
+  "year": 1302,
+  "era": "yuan",
+  "medium": "Веерная живопись (альбомный лист), тушь и краски на шёлке",
+  "size": "28,6 × 30 см",
+  "shape": "square",
+  "themes": [
+   "landscape",
+   "daily",
+   "human"
+  ],
+  "philosophy": [
+   "daoism"
+  ],
+  "seen": "Водный край с деревней: два рыбака, человек с ослом и обитатель дома.",
+  "details": "Сине-зелёная манера; колючие деревья и шероховатые камни северной традиции соединены с плоским южным ландшафтом.",
+  "symbols": "Рыбак — частый образ жизни вдали от службы и суеты.",
+  "fact": "Художник, отпрыск павшего дома Сун, в 1286 г. поступил на службу ко двору Хубилая.",
+  "ideas": "Мечта о простой жизни.",
+  "link": "Идеал рыбака-отшельника близок даосской традиции; личные чувства художника здесь можно лишь предполагать.",
+  "nature": "Люди заняты делом в ладу с водой и берегом.",
+  "today": "О тоске по тихой жизни среди обязанностей."
+ },
+ {
+  "id": "met-40508",
+  "museum": "met",
+  "apiId": "40508",
+  "accession": "1973.120.5",
+  "sourceUrl": "https://www.metmuseum.org/art/collection/search/40508",
+  "image": "https://images.metmuseum.org/CRDImages/as/web-large/DP153682.jpg",
+  "imageFull": "https://images.metmuseum.org/CRDImages/as/original/DP153682.jpg",
+  "license": "Public Domain (Met Open Access, CC0)",
+  "urlSource": "Met Collection API",
+  "title": "«Две сосны, ровная даль»",
+  "original": "雙松平遠圖",
+  "english": "Twin Pines, Level Distance",
+  "artistId": "zhao-mengfu",
+  "artist": "Чжао Мэнфу",
+  "life": "1254–1322",
+  "date": "около 1310 г.",
+  "year": 1310,
+  "era": "yuan",
+  "medium": "Горизонтальный свиток, тушь на бумаге",
+  "size": "26,8 × 107,5 см (изображение)",
+  "shape": "panorama",
+  "themes": [
+   "landscape",
+   "plants"
+  ],
+  "philosophy": [
+   "daoism",
+   "confucianism"
+  ],
+  "seen": "Две сосны на переднем берегу, широкая водная гладь и низкие горы вдали.",
+  "details": "Линии сухой кистью напоминают каллиграфию; вода передана почти нетронутой бумагой; на свитке есть авторская надпись.",
+  "symbols": "Сосна — знак стойкости и нравственной твёрдости.",
+  "fact": "Чжао Мэнфу сознательно соединял живопись с приёмами каллиграфии и обращался к древним образцам.",
+  "ideas": "Стойкость, простота, возвращение к основам.",
+  "link": "Пустота близка даосской эстетике, сосны — конфуцианскому идеалу достоинства; это прочтения.",
+  "nature": "Пространство между берегами оставляет место размышлению.",
+  "today": "Пример того, как отказ от подробностей усиливает образ."
+ },
+ {
+  "id": "cma-1963-259",
+  "museum": "cma",
+  "apiId": "1963.259",
+  "accession": "1963.259",
+  "sourceUrl": "https://clevelandart.org/art/1963.259",
+  "image": "https://openaccess-cdn.clevelandart.org/1963.259/1963.259_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1963.259/1963.259_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Поэтическое настроение в соломенной беседке»",
+  "original": "草亭詩意",
+  "english": "Poetic Feeling in a Thatched Pavilion",
+  "artistId": "wu-zhen",
+  "artist": "У Чжэнь",
+  "life": "1280–1354",
+  "date": "1347 г.",
+  "year": 1347,
+  "era": "yuan",
+  "medium": "Горизонтальный свиток, тушь на бумаге",
+  "size": "24 × 99,9 см (живопись)",
+  "shape": "panorama",
+  "themes": [
+   "landscape",
+   "human"
+  ],
+  "philosophy": [
+   "daoism",
+   "buddhism"
+  ],
+  "seen": "Уединённая беседка под соломенной крышей среди деревьев и камней.",
+  "details": "Авторское стихотворение говорит о лесе, птицах, соснах и бамбуке, источнике и камнях, цитре и книгах.",
+  "symbols": "Беседка отшельника — знак жизни вдали от мирской «пыли».",
+  "fact": "Художник пишет, что в 1347 г. исполнил свиток для Юаньцзэ, и подписывается «монах цветов сливы». Позднюю приписку оставил Шэнь Чжоу.",
+  "ideas": "Довольство и следование своей природе.",
+  "link": "Стихи говорят об отдалении от суеты и о свободе — мотивы, близкие даосизму и буддизму.",
+  "nature": "Дом почти сливается с рощей.",
+  "today": "Образ места, где можно восстановить внимание."
+ },
+ {
+  "id": "cma-1997-95",
+  "museum": "cma",
+  "apiId": "1997.95",
+  "accession": "1997.95",
+  "sourceUrl": "https://clevelandart.org/art/1997.95",
+  "image": "https://openaccess-cdn.clevelandart.org/1997.95/1997.95_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1997.95/1997.95_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Горы бессмертных»",
+  "original": "仙山圖",
+  "english": "Mountains of the Immortals",
+  "artistId": "chen-ruyan",
+  "artist": "Чэнь Жуянь",
+  "life": "около 1331–1371",
+  "date": "1300–1370 гг.",
+  "year": 1360,
+  "era": "yuan",
+  "medium": "Горизонтальный свиток, тушь и краски на шёлке",
+  "size": "33,4 × 97,3 см (живопись)",
+  "shape": "panorama",
+  "themes": [
+   "religion",
+   "landscape",
+   "human",
+   "animals"
+  ],
+  "philosophy": [
+   "daoism"
+  ],
+  "seen": "Уединённая горная долина с людьми в древних одеждах, оленями и журавлями; бессмертный в красном летит на журавле.",
+  "details": "Глубокие зелёные тона, высокие сосны, всадник на журавле в небе.",
+  "symbols": "Журавль, олень и сосна связаны с долголетием и миром бессмертных.",
+  "fact": "На свитке есть надпись Ни Цзаня, датированная 1371 г. Художник был казнён в 1371 г.",
+  "ideas": "Поиск рая и долголетия.",
+  "link": "Прямой даосский образный мир — бессмертные (сянь).",
+  "nature": "Природа идеальна: люди и звери живут в согласии.",
+  "today": "О том, какие убежища воображают люди в смутное время."
+ },
+ {
+  "id": "cma-1964-43",
+  "museum": "cma",
+  "apiId": "1964.43",
+  "accession": "1964.43",
+  "sourceUrl": "https://clevelandart.org/art/1964.43",
+  "image": "https://openaccess-cdn.clevelandart.org/1964.43/1964.43_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1964.43/1964.43_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Старая сосна»",
+  "original": "畫松圖",
+  "english": "Old Pine Tree",
+  "artistId": "wen-zhengming",
+  "artist": "Вэнь Чжэнмин",
+  "life": "1470–1559",
+  "date": "конец 1530-х гг.",
+  "year": 1538,
+  "era": "ming",
+  "medium": "Горизонтальный свиток, тушь на бумаге",
+  "size": "28 × 139,3 см (живопись)",
+  "shape": "panorama",
+  "themes": [
+   "plants"
+  ],
+  "philosophy": [
+   "yinyang",
+   "confucianism"
+  ],
+  "seen": "Узловатая сосна, оплетённая лианой.",
+  "details": "Ритм штрихов и тонов туши превращает дерево почти в абстракцию; раскрытие и сжатие, подъём и спад.",
+  "symbols": "Надпись сравнивает «усы дракона» с лесом копий и говорит о неукротимой силе перемен.",
+  "fact": "Музей подчёркивает объединение противоположностей в построении свитка.",
+  "ideas": "Перемена и стойкость.",
+  "link": "Единство противоположностей созвучно инь-ян; сосна традиционно означает нравственную твёрдость.",
+  "nature": "Одно дерево вмещает энергию целого ландшафта.",
+  "today": "Старость может быть полна движения."
+ },
+ {
+  "id": "cma-1954-126",
+  "museum": "cma",
+  "apiId": "1954.126",
+  "accession": "1954.126",
+  "sourceUrl": "https://clevelandart.org/art/1954.126",
+  "image": "https://openaccess-cdn.clevelandart.org/1954.126/1954.126_web.jpg",
+  "imageFull": "https://openaccess-cdn.clevelandart.org/1954.126/1954.126_print.jpg",
+  "license": "CC0",
+  "urlSource": "Открытая таблица Cleveland Museum of Art (GitHub)",
+  "title": "«Весенняя дымка над Цзяннанью»",
+  "original": "江南春靄圖",
+  "english": "Spring Mist over Jiangnan",
+  "artistId": "shitao",
+  "artist": "Шитао",
+  "life": "1642–1707",
+  "date": "1697 г.",
+  "year": 1697,
+  "era": "qing",
+  "medium": "Вертикальный свиток, тушь и лёгкие краски на бумаге",
+  "size": "39 × 52 см (живопись)",
+  "shape": "wide",
+  "themes": [
+   "landscape"
+  ],
+  "philosophy": [
+   "daoism",
+   "buddhism"
+  ],
+  "seen": "Весенний речной край в дымке.",
+  "details": "Длинная авторская надпись занимает важное место в композиции; стихи говорят о разливе у моста Янцзы, ивах и цветах сливы.",
+  "symbols": "Ивы традиционно напоминают о расставании.",
+  "fact": "Надпись сообщает, что весной 1697 г. работа подарена Ван Мутину, отправлявшемуся в Фуцзянь.",
+  "ideas": "Дружба, разлука и обновление весны.",
+  "link": "Шитао был связан с чаньским монашеством, позднее обращался к даосизму; прямой программы в этой работе не доказано.",
+  "nature": "Пейзаж становится прощальным посланием.",
+  "today": "Искусство как подарок конкретному человеку."
+ }
+];
+</script>
+<script>
+window.Museum = window.Museum || {};
+Museum.eras = {
+  tang:{name:"Тан",full:"Династия Тан",years:"618–907"},
+  nsong:{name:"Северная Сун",full:"Северная Сун",years:"960–1127"},
+  ssong:{name:"Южная Сун",full:"Южная Сун",years:"1127–1279"},
+  yuan:{name:"Юань",full:"Династия Юань",years:"1271–1368"},
+  ming:{name:"Мин",full:"Династия Мин",years:"1368–1644"},
+  qing:{name:"Цин",full:"Династия Цин",years:"1644–1911"}
+};
+Museum.themes = {landscape:"Горы и воды",human:"Человек",animals:"Животные",plants:"Растения",daily:"Повседневная жизнь",history:"История и этика",religion:"Религиозные образы"};
+Museum.schools = {daoism:"Даосизм",confucianism:"Конфуцианство",buddhism:"Буддизм",yinyang:"Инь и Ян"};
+Museum.museums = {cma:"The Cleveland Museum of Art",met:"The Metropolitan Museum of Art"};
+
+Museum.artists = [
+ {id:"gu-kaizhi",name:"Гу Кайчжи",zh:"顧愷之",life:"около 344 — около 406",era:"Восточная Цзинь",major:true,
+  bio:"Живописец, поэт и теоретик искусства, служивший при дворе Восточной Цзинь. Известен главным образом по литературным свидетельствам и позднейшим копиям.",
+  style:"Тонкая непрерывная линия; важность передачи «духа» человека, особенно через взгляд.",
+  known:["«Наставления придворной наставницы» — свиток, приписываемый Гу Кайчжи; считается ранней копией (Британский музей)","«Фея реки Ло» — известна по копиям эпохи Сун"],
+  note:"Достоверных подлинников не сохранилось. Изображение в галерее не показано.",
+  links:[["Британский музей: свиток «Наставления»","https://www.britishmuseum.org/collection/object/A_1903-0408-0-1-b"]]},
+ {id:"wu-daozi",name:"У Даоцзы",zh:"吳道子",life:"около 680 — около 760",era:"Тан",major:true,
+  bio:"Прославленный мастер эпохи Тан, придворный художник при Сюань-цзуне, автор многочисленных росписей буддийских и даосских храмов.",
+  style:"По описаниям древних авторов — стремительная, меняющая толщину линия, создающая ощущение движения.",
+  known:["Храмовые росписи в Чанъани и Лояне (не сохранились)","Образы, связываемые с его манерой по поздним копиям и оттискам"],
+  note:"Бесспорных подлинных работ не известно, поэтому мы не показываем «его» картину.",
+  links:[["Britannica: Wu Daoxuan","https://www.britannica.com/biography/Wu-Daoxuan"]]},
+ {id:"fan-kuan",name:"Фань Куань",zh:"范寬",life:"около 960 — около 1030",era:"Северная Сун",major:true,
+  bio:"Пейзажист из Шэньси, учившийся сначала у старых мастеров, а затем непосредственно у природы гор.",
+  style:"Монументальная центральная вершина, плотные мелкие штрихи («капли дождя»), крошечные путники у подножия.",
+  known:["«Путники среди гор и потоков», около 1000 г. (Национальный дворец-музей, Тайбэй)"],
+  note:"Изображение не включено: для него здесь не проверены прямой адрес файла и условия использования.",
+  links:[["Национальный дворец-музей: выставка о Фань Куане","https://theme.npm.edu.tw/exh104/FanKuan/en/index.html"]]},
+ {id:"guo-xi",name:"Го Си",zh:"郭熙",life:"около 1000 — около 1090",era:"Северная Сун",major:true,
+  bio:"Ведущий придворный пейзажист при императоре Шэнь-цзуне. Мысли о пейзаже записал его сын Го Сы.",
+  style:"Облакоподобные горы, влажные размывы, «три дали»: высокая, глубокая и ровная.",
+  known:["«Ранняя весна», 1072 г. (Тайбэй)","«Старые деревья, ровная даль» (Метрополитен)"],
+  links:[["Национальный дворец-музей: «Ранняя весна»","https://theme.npm.edu.tw/exh104/npmforfun/en/Selection/Selection3.html"]]},
+ {id:"li-tang",name:"Ли Тан",zh:"李唐",life:"около 1070-х — около 1150-х",era:"Северная и Южная Сун",major:true,
+  bio:"Придворный художник, переживший падение Северной Сун и продолживший службу на юге.",
+  style:"Мощные скалы, «топорные» штрихи; его манера повлияла на Ма Юаня и Ся Гуя.",
+  known:["«Шелест сосен в десяти тысячах ущелий», 1124 г. (Тайбэй)","«Вэнь-гун из Цзинь возвращает своё государство» — приписывается"],
+  links:[["Национальный дворец-музей: «Шелест сосен»","https://theme.npm.edu.tw/exh104/npmforfun/en/Selection/Selection4.html"]]},
+ {id:"ma-yuan",name:"Ма Юань",zh:"馬遠",life:"около 1150 — после 1255 (по каталогу Кливлендского музея)",era:"Южная Сун",major:true,
+  bio:"Представитель семьи придворных художников, работавший в академии Южной Сун.",
+  style:"Асимметрия «одного угла», большие свободные пространства, резкие скальные штрихи.",
+  known:["«Созерцание оленя у ручья»","«Вино под луной» (приписывается)","«На горной тропе весной» (Тайбэй)"],
+  links:[["Britannica: Ma Yuan","https://www.britannica.com/biography/Ma-Yuan-Chinese-painter"]]},
+ {id:"xia-gui",name:"Ся Гуй",zh:"夏珪",life:"работал около 1195–1230",era:"Южная Сун",major:true,
+  bio:"Придворный пейзажист; вместе с Ма Юанем дал название школе «Ма — Ся».",
+  style:"Лаконичная композиция, влажная тушь, энергичные штрихи и туманные просторы.",
+  known:["«Чистые дали над потоками и горами» (Тайбэй)","«Горный рынок, проясняющаяся дымка» (Метрополитен)"],
+  links:[["Britannica: Xia Gui","https://www.britannica.com/biography/Xia-Gui"]]},
+ {id:"zhao-mengfu",name:"Чжао Мэнфу",zh:"趙孟頫",life:"1254–1322",era:"Юань",major:true,
+  bio:"Потомок императорского дома Сун, каллиграф, живописец и сановник при дворе Юань.",
+  style:"«Дух древности», соединение живописи и каллиграфии, разнообразие жанров.",
+  known:["«Осенние краски на горах Цяо и Хуа» (Тайбэй)","«Две сосны, ровная даль»","«Бамбук, камни и уединённые орхидеи»"],links:[]},
+ {id:"han-gan",name:"Хань Гань",zh:"韓幹",life:"работал около 742–756",era:"Тан",bio:"Танский мастер, особенно известный изображениями коней.",style:"Выразительная линия и объёмная моделировка тела.",known:["«Белый, сияющий в ночи»"],links:[]},
+ {id:"li-gonglin",name:"Ли Гунлинь",zh:"李公麟",life:"около 1041–1106",era:"Северная Сун",bio:"Учёный-чиновник, художник и знаток древности.",style:"Мастер линейного рисунка тушью (баймяо).",known:["«Канон сыновней почтительности»"],links:[]},
+ {id:"mi-youren",name:"Ми Южэнь",zh:"米友仁",life:"1072–1151",era:"Сун",bio:"Старший сын художественного критика Ми Фу, художник и каллиграф.",style:"Туманные горы, набранные влажными точками туши.",known:["«Облачные горы»"],links:[]},
+ {id:"ma-lin",name:"Ма Линь",zh:"馬麟",life:"около 1185 — после 1260",era:"Южная Сун",bio:"Придворный художник, сын Ма Юаня.",style:"Поэтичная пустота и тонкие размывы.",known:["«Пейзаж с летящими гусями»","«Учёный, созерцающий облака»"],links:[]},
+ {id:"li-song",name:"Ли Сун",zh:"李嵩",life:"работал около 1190–1230",era:"Южная Сун",bio:"Придворный художник из Ханчжоу.",style:"Скрупулёзное изображение детей, разносчиков и товаров.",known:["«Разносчик мелочей»"],links:[]},
+ {id:"muqi",name:"Фачан Муци",zh:"法常 牧谿",life:"1220–1280",era:"Южная Сун",bio:"Чаньский монах-живописец; его работы высоко ценились в Японии.",style:"Свободная тушь, мягкие переходы света и мглы.",known:["«Дракон»","«Тигр»"],links:[]},
+ {id:"wu-zhen",name:"У Чжэнь",zh:"吳鎮",life:"1280–1354",era:"Юань",bio:"Один из «четырёх великих мастеров Юань», живший вдали от службы.",style:"Влажная плотная тушь, спокойные мотивы рыбаков и отшельников.",known:["«Соломенная беседка»"],links:[]},
+ {id:"chen-ruyan",name:"Чэнь Жуянь",zh:"陳汝言",life:"около 1331–1371",era:"Юань — начало Мин",bio:"Художник из Сучжоу; казнён в начале эпохи Мин.",style:"Обращение к сине-зелёному пейзажу древней традиции.",known:["«Горы бессмертных»"],links:[]},
+ {id:"wen-zhengming",name:"Вэнь Чжэнмин",zh:"文徵明",life:"1470–1559",era:"Мин",bio:"Живописец, каллиграф и поэт из Сучжоу, один из лидеров школы У.",style:"Утончённая и разнообразная кисть учёного-художника.",known:["«Старая сосна»"],links:[]},
+ {id:"shitao",name:"Шитао",zh:"石濤",life:"1642–1707",era:"Цин",bio:"Потомок рода Мин, художник-монах и теоретик живописи.",style:"Свободная, новаторская кисть; идея «единой черты».",known:["«Весенняя дымка над Цзяннанью»"],links:[]}
+];
+
+Museum.philosophy = [
+ {id:"daoism",seal:"道",name:"Даосизм",people:"Лао-цзы (традиционный автор «Дао дэ цзина»), Чжуан-цзы",
+  ideas:"Дао — Путь, порождающий всё сущее и не исчерпываемый словами. Идеал у-вэй — действие без насилия над естественным ходом вещей. Цзыжань — «само по себе таковое», естественность.",
+  nature:"Человек — часть мира, а не его хозяин; следует учиться у воды: она уступает, но преодолевает.",
+  human:"Ценятся простота, внутренняя свобода и отказ от чрезмерных притязаний.",works:["cma-1997-95","cma-1963-259","cma-1961-421"]},
+ {id:"confucianism",seal:"儒",name:"Конфуцианство",people:"Конфуций (551–479 до н. э.), Мэн-цзы, Сюнь-цзы; позднее Чжу Си",
+  ideas:"Жэнь — человечность; ли — ритуал и должное поведение; сяо — сыновняя почтительность. Благородный муж непрерывно совершенствует себя.",
+  nature:"Природный порядок и порядок человеческий соотносятся; природные образы служат примерами добродетелей.",
+  human:"Человек раскрывается в отношениях: в семье, учении и службе.",works:["met-39895","cma-1963-515","met-40051"]},
+ {id:"buddhism",seal:"佛",name:"Буддизм в Китае",people:"Кумараджива, Сюаньцзан, Бодхидхарма (по традиции), Хуэйнэн",
+  ideas:"Пришёл из Индии примерно на рубеже нашей эры. Непостоянство, причины страдания, сострадание и освобождение. Китайская школа чань подчёркивает прямое прозрение и практику созерцания.",
+  nature:"Всё взаимозависимо и изменчиво.",
+  human:"Каждый способен пробудиться; важны внимательность и сострадание.",works:["cma-1958-427-1","cma-1958-427-2","cma-1961-421"]},
+ {id:"yinyang",seal:"陰陽",name:"Инь и Ян",people:"Древняя космология; школа инь-ян (Цзоу Янь), «Книга перемен» и комментарии к ней",
+  ideas:"Это не отдельная религия, а способ описывать перемены: тёмное и светлое, покой и движение, восприимчивое и деятельное дополняют и порождают друг друга.",
+  nature:"Смена дня и ночи, сезонов; гора и вода.",
+  human:"Здоровье и мудрость понимаются как подвижное равновесие.",works:["cma-1958-427-1","cma-1958-427-2","cma-1964-43"]}
+];
+Museum.daoPainting = [
+ {title:"Гармония человека и природы",zh:"天人",text:"Фигуры в пейзаже часто малы. Это можно понимать не как ничтожность человека, а как его включённость в целое.",work:"cma-1952-285"},
+ {title:"Естественность",zh:"自然",text:"Свободная кисть позволяет туши растекаться и «дышать»; мастерство стремится выглядеть непринуждённым.",work:"cma-1933-220"},
+ {title:"Пустота и пространство",zh:"虛",text:"Незаписанный шёлк или бумага становятся водой, туманом, небом. В «Дао дэ цзине» пустота сосуда делает его полезным.",work:"cma-1961-421"},
+ {title:"Путь Дао",zh:"道",text:"Горизонтальный свиток разворачивают участок за участком: зритель сам проходит путь через пейзаж.",work:"cma-1953-126"},
+ {title:"Единство противоположностей",zh:"陰陽",text:"Гора и вода, густая и бледная тушь, плотное и пустое создают равновесие.",work:"cma-1958-427-1"}
+];
+Museum.history = [
+ {era:"До эпохи Тан",years:"до 618",title:"Линия и повествование",text:"Расписные шёлковые знамёна, росписи гробниц и храмов. В эпоху Шести династий формируется художественная критика; Се Хэ формулирует «шесть законов» живописи. Распространяется буддизм.",works:[]},
+ {key:"tang",era:"Тан",years:"618–907",title:"Космополитичная империя",text:"Расцвет придворной и храмовой живописи, фигур и коней; складываются подходы к пейзажу, в том числе сине-зелёный стиль.",works:["met-39901"]},
+ {era:"Пять династий",years:"907–960",title:"Рождение большого пейзажа",text:"В годы раздробленности мастера Севера и Юга (Цзин Хао, Дун Юань и другие) делают пейзаж самостоятельной большой темой.",works:[]},
+ {key:"nsong",era:"Северная Сун",years:"960–1127",title:"Монументальные горы",text:"Огромные горные композиции, неоконфуцианская мысль, придворная академия и появление идеала живописи учёных.",works:["met-39668","cma-1953-126","met-39895"]},
+ {key:"ssong",era:"Южная Сун",years:"1127–1279",title:"Лирика малого формата",text:"Двор переезжает в Ханчжоу. Альбомные листы и веера, асимметрия, туман и поэтическая пустота; чаньская живопись тушью.",works:["cma-1933-220","cma-1997-88","cma-1958-427-1"]},
+ {key:"yuan",era:"Юань",years:"1271–1368",title:"Кисть учёного",text:"При монгольской династии многие литераторы вне службы обращаются к живописи как личному высказыванию, соединяя её с поэзией и каллиграфией.",works:["met-40508","cma-1963-515","cma-1963-259"]},
+ {key:"ming",era:"Мин",years:"1368–1644",title:"Школы и традиции",text:"Придворная школа и школа Чжэ соседствуют с сучжоуской школой У; художники сознательно переосмысляют наследие прошлого.",works:["cma-1964-43"]},
+ {key:"qing",era:"Цин",years:"1644–1911",title:"Ортодоксы и индивидуалисты",text:"Ортодоксальное направление опирается на древние образцы; «индивидуалисты», среди которых Шитао и Чжу Да, ищут собственный язык.",works:["cma-1954-126"]}
+];
+</script>
+<script>
+/* The Metropolitan Museum of Art Collection API — https://metmuseum.github.io/ */
+(function (M) {
+  M.api = M.api || {};
+  M.api.met = async function (objectId) {
+    const res = await fetch(`https://collectionapi.metmuseum.org/public/collection/v1/objects/${encodeURIComponent(objectId)}`);
+    if (!res.ok) throw new Error("Met API " + res.status);
+    const d = await res.json();
+    if (!d.isPublicDomain) return { web: null, full: null, license: "не Public Domain" };
+    return { web: d.primaryImageSmall || d.primaryImage || null, full: d.primaryImage || null,
+             license: "Public Domain", title: d.title, accession: d.accessionNumber };
+  };
+})(window.Museum);
+</script>
+<script>
+/* Cleveland Museum of Art Open Access API — https://openaccess-api.clevelandart.org/ */
+(function (M) {
+  M.api = M.api || {};
+  M.api.cleveland = async function (accession) {
+    const res = await fetch(`https://openaccess-api.clevelandart.org/api/artworks/${encodeURIComponent(accession)}`);
+    if (!res.ok) throw new Error("Cleveland API " + res.status);
+    const d = (await res.json()).data;
+    if (d.share_license_status !== "CC0") return { web: null, full: null, license: d.share_license_status };
+    const i = d.images || {};
+    return { web: i.web ? i.web.url : null, full: i.print ? i.print.url : null,
+             license: "CC0", title: d.title, accession: d.accession_number };
+  };
+})(window.Museum);
+</script>
+<script>
+/* Загрузка изображений: проверенный адрес → резервный → официальный API → заглушка. */
+(function (M) {
+  const KEY = "scroll-museum-v1";
+  const OK_TTL = 7 * 864e5;      // найденные адреса храним неделю
+  const FAIL_TTL = 30 * 6e4;     // неудачные перепроверяем через 30 минут
+  let cache = {};
+  try { cache = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) {}
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cache)); } catch (e) {} };
+  const fresh = (e, ttl) => e && Date.now() - e.t < ttl;
+  const pending = {};
+
+  function probe(url, timeout = 20000) {
+    return new Promise((resolve) => {
+      const img = new Image();
+      const done = (ok) => { clearTimeout(timer); img.onload = img.onerror = null; resolve(ok); };
+      const timer = setTimeout(() => done(false), timeout);
+      img.onload = () => done(img.naturalWidth > 1 && img.naturalHeight > 1);
+      img.onerror = () => done(false);
+      img.src = url;
+    });
+  }
+
+  async function fromApi(work) {
+    const key = "api:" + work.id;
+    if (fresh(cache[key], OK_TTL)) return cache[key].v;
+    try {
+      const v = await (work.museum === "met" ? M.api.met(work.apiId) : M.api.cleveland(work.apiId));
+      cache[key] = { t: Date.now(), v }; save();
+      return v;
+    } catch (e) {
+      return cache[key] ? cache[key].v : null; // API недоступен — берём сохранённое
+    }
+  }
+
+  async function find(work, full) {
+    const key = (full ? "full:" : "web:") + work.id;
+    const hit = cache[key];
+    if (hit && hit.url && fresh(hit, OK_TTL) && await probe(hit.url)) return hit.url;
+    if (hit && !hit.url && fresh(hit, FAIL_TTL)) return null;
+
+    const stored = full ? [work.imageFull, work.image] : [work.image];
+    for (const url of stored.filter(Boolean)) {
+      if (await probe(url, full ? 60000 : 20000)) return remember(key, url);
+    }
+    const api = await fromApi(work);
+    if (api) {
+      const list = full ? [api.full, api.web] : [api.web, api.full];
+      for (const url of list.filter(Boolean)) if (!stored.includes(url) && await probe(url, 60000)) return remember(key, url);
+    }
+    return remember(key, null);
+  }
+  function remember(key, url) { cache[key] = { t: Date.now(), url }; save(); return url; }
+
+  M.images = {
+    resolve(work, full) {
+      const k = work.id + !!full;
+      if (!pending[k]) pending[k] = find(work, full).finally(() => delete pending[k]);
+      return pending[k];
+    },
+    forget(id) { ["web:", "full:", "api:"].forEach((p) => delete cache[p + id]); save(); },
+
+    /* Заполняет все .art[data-work] внутри узла, когда они близко к экрану. */
+    hydrate(root) {
+      const nodes = root.querySelectorAll(".art[data-work]");
+      if (!("IntersectionObserver" in window)) return nodes.forEach(fill);
+      const io = new IntersectionObserver((entries) => entries.forEach((en) => {
+        if (en.isIntersecting) { io.unobserve(en.target); fill(en.target); }
+      }), { rootMargin: "300px" });
+      nodes.forEach((n) => io.observe(n));
+    }
+  };
+
+  async function fill(node) {
+    const work = M.byId(node.dataset.work);
+    node.innerHTML = '<span class="art-wait">Разворачиваем свиток…</span>';
+    const url = await M.images.resolve(work);
+    if (!node.isConnected) return;
+    if (!url) return missing(node, work);
+    const img = document.createElement("img");
+    img.alt = `${work.title}. ${work.artist}`;
+    img.decoding = "async";
+    img.onload = () => node.classList.add("loaded");
+    img.onerror = () => missing(node, work);
+    img.src = url;
+    node.replaceChildren(img);
+  }
+
+  function missing(node, work) {
+    node.classList.add("missing");
+    node.innerHTML = `<span class="art-missing"><b lang="zh">${work.original}</b>Изображение временно недоступно</span>`;
+  }
+
+  window.addEventListener("online", () => {
+    Object.keys(cache).forEach((k) => { if (cache[k].url === null) delete cache[k]; }); save();
+  });
+})(window.Museum);
+</script>
+<script>
+(function (M) {
+  M.byId = (id) => M.artworks.find((w) => w.id === id);
+  M.artistById = (id) => M.artists.find((a) => a.id === id);
+  M.esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  M.norm = (s) => String(s).toLowerCase().replace(/ё/g, "е").replace(/[«»"’']/g, "").trim();
+  const e = M.esc;
+  M.ui = {
+    seal: (t, cls = "") => `<span class="seal ${cls}" lang="zh" aria-hidden="true">${t}</span>`,
+    art: (w) => `<span class="art" data-work="${w.id}"></span>`,
+    card: (w) => `
+      <article class="card shape-${w.shape} reveal">
+        <a href="#/work/${w.id}">
+          <span class="rod"></span>
+          <span class="mount">${M.ui.art(w)}</span>
+          <span class="rod"></span>
+          <span class="label">
+            <span class="label-title">${e(w.title)}</span>
+            <span class="label-zh" lang="zh">${w.original}</span>
+            <span class="label-meta">${e(w.artist)}</span>
+            <span class="label-meta">${e(w.date)} · ${M.eras[w.era].name}</span>
+          </span>
+        </a>
+      </article>`,
+    grid: (ids) => `<div class="grid">${ids.map((id) => M.ui.card(M.byId(id))).join("")}</div>`,
+    head: (zh, title, text) => `
+      <header class="page-head">
+        <p class="vertical" lang="zh" aria-hidden="true">${zh}</p>
+        <div><h1>${title}</h1><p>${text}</p></div>
+      </header>`
+  };
+})(window.Museum);
+</script>
+<script>
+/* Полноэкранный просмотр: колесо, кнопки, перетаскивание, щипок двумя пальцами. */
+(function (M) {
+  let dlg, stage, img, status, scale = 1, x = 0, y = 0;
+  const points = new Map();
+  let startDist = 0, startScale = 1;
+
+  function apply() {
+    if (scale <= 1) { x = 0; y = 0; }
+    img.style.transform = `translate(${x}px, ${y}px) scale(${scale})`;
+  }
+  function zoom(next) { scale = Math.min(10, Math.max(1, next)); apply(); }
+
+  function build() {
+    dlg = document.createElement("dialog");
+    dlg.className = "viewer";
+    dlg.setAttribute("aria-label", "Просмотр картины");
+    dlg.innerHTML = `
+      <div class="viewer-bar"><span class="viewer-title"></span><button data-a="close" aria-label="Закрыть">✕</button></div>
+      <div class="viewer-stage"><p class="viewer-status" role="status"></p><img alt=""></div>
+      <div class="viewer-tools">
+        <button data-a="out" aria-label="Уменьшить">−</button>
+        <button data-a="reset">По размеру</button>
+        <button data-a="in" aria-label="Увеличить">+</button>
+      </div>`;
+    document.body.appendChild(dlg);
+    stage = dlg.querySelector(".viewer-stage"); img = dlg.querySelector("img"); status = dlg.querySelector(".viewer-status");
+
+    dlg.addEventListener("click", (ev) => {
+      const a = ev.target.dataset.a;
+      if (a === "close") dlg.close();
+      if (a === "in") zoom(scale * 1.5);
+      if (a === "out") zoom(scale / 1.5);
+      if (a === "reset") zoom(1);
+    });
+    dlg.addEventListener("close", () => { document.body.classList.remove("locked"); img.removeAttribute("src"); points.clear(); });
+    dlg.addEventListener("keydown", (ev) => {
+      if (ev.key === "+" || ev.key === "=") zoom(scale * 1.4);
+      if (ev.key === "-") zoom(scale / 1.4);
+      const step = { ArrowLeft: [60, 0], ArrowRight: [-60, 0], ArrowUp: [0, 60], ArrowDown: [0, -60] }[ev.key];
+      if (step && scale > 1) { x += step[0]; y += step[1]; apply(); ev.preventDefault(); }
+    });
+    stage.addEventListener("wheel", (ev) => { ev.preventDefault(); zoom(scale * (ev.deltaY < 0 ? 1.15 : 0.87)); }, { passive: false });
+    stage.addEventListener("dblclick", () => zoom(scale > 1 ? 1 : 3));
+    stage.addEventListener("pointerdown", (ev) => {
+      stage.setPointerCapture(ev.pointerId);
+      points.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+      if (points.size === 2) { const [a, b] = [...points.values()]; startDist = Math.hypot(a.x - b.x, a.y - b.y); startScale = scale; }
+    });
+    stage.addEventListener("pointermove", (ev) => {
+      const p = points.get(ev.pointerId); if (!p) return;
+      const dx = ev.clientX - p.x, dy = ev.clientY - p.y;
+      points.set(ev.pointerId, { x: ev.clientX, y: ev.clientY });
+      if (points.size === 2) { const [a, b] = [...points.values()]; if (startDist) zoom(startScale * Math.hypot(a.x - b.x, a.y - b.y) / startDist); }
+      else if (scale > 1) { x += dx; y += dy; apply(); }
+    });
+    ["pointerup", "pointercancel"].forEach((t) => stage.addEventListener(t, (ev) => points.delete(ev.pointerId)));
+  }
+
+  M.viewer = {
+    async open(work) {
+      if (!dlg) build();
+      dlg.querySelector(".viewer-title").textContent = work.title;
+      img.hidden = true; img.alt = work.title; scale = 1; apply();
+      status.textContent = "Загружаем изображение…";
+      document.body.classList.add("locked");
+      dlg.showModal();
+      const token = (this.token = Symbol());
+      const show = (url) => { if (token !== this.token || !dlg.open || !url) return; img.src = url; img.hidden = false; status.textContent = ""; };
+      const web = await M.images.resolve(work);
+      show(web);
+      if (web && dlg.open) status.textContent = "Загружаем высокое разрешение…";
+      const full = await M.images.resolve(work, true);
+      show(full);
+      if (token === this.token) status.textContent = full || web ? "" : "Изображение временно недоступно";
+    },
+    close() { if (dlg && dlg.open) dlg.close(); }
+  };
+})(window.Museum);
+</script>
+<script>
+(function (M) {
+  M.pages = M.pages || {};
+  M.pages.home = () => {
+    const wide = M.byId("cma-1953-126"), tall = M.byId("cma-1958-427-1");
+    return {
+      title: "Главная",
+      html: `
+      <section class="hero">
+        <div class="hero-text">
+          <p class="vertical" lang="zh" aria-hidden="true">山水有清音</p>
+          <div>
+            <h1>Галерея древних китайских свитков</h1>
+            <p>Цифровой музей живописи и философии: ${M.artworks.length} произведение из открытых коллекций музеев Кливленда и Метрополитен.</p>
+            <p class="actions"><a class="btn" href="#/gallery">Войти в галерею</a><a class="btn ghost" href="#/philosophy">О философии</a></p>
+          </div>
+        </div>
+        <figure class="hero-scroll wide-only">
+          <div class="handscroll"><span class="knob"></span><a class="mount" href="#/work/${wide.id}">${M.ui.art(wide)}</a><span class="knob"></span></div>
+          <figcaption>${wide.title} · неизвестный художник · ${wide.date}</figcaption>
+        </figure>
+        <figure class="hero-scroll narrow-only">
+          <span class="rod"></span><a class="mount" href="#/work/${tall.id}">${M.ui.art(tall)}</a><span class="rod"></span>
+          <figcaption>${tall.title} · ${tall.artist}</figcaption>
+        </figure>
+      </section>
+      <section class="intro reveal">
+        ${M.ui.seal("觀", "big")}
+        <div><h2>Как смотреть свиток</h2>
+        <p>Горизонтальный свиток не вешали целиком: его разворачивали на столе, участок за участком, справа налево. Вертикальный вывешивали на время — по сезону или к событию. Не спешите: найдите путника, мост, пустое пространство.</p></div>
+      </section>
+      <section><h2>С чего начать</h2>${M.ui.grid(["met-39901", "cma-1997-88", "cma-1958-427-2"])}</section>
+      <nav class="halls reveal" aria-label="Залы музея">
+        <a href="#/artists"><b lang="zh">畫家</b><span>Художники</span></a>
+        <a href="#/philosophy"><b lang="zh">思想</b><span>Философия</span></a>
+        <a href="#/history"><b lang="zh">歷史</b><span>История</span></a>
+        <a href="#/about"><b lang="zh">館記</b><span>О проекте</span></a>
+      </nav>`
+    };
+  };
+})(window.Museum);
+</script>
+<script>
+(function (M) {
+  const state = { q: "", era: "", school: "", theme: "" };
+  const select = (name, label, options) => `
+    <label>${label}<select name="${name}"><option value="">Все</option>
+    ${Object.entries(options).map(([k, v]) => `<option value="${k}"${state[name] === k ? " selected" : ""}>${v}</option>`).join("")}</select></label>`;
+
+  function matches(w) {
+    const artist = w.artistId ? M.artistById(w.artistId) : null;
+    const hay = M.norm([w.title, w.original, w.english, w.artist, artist ? artist.name + artist.zh : ""].join(" "));
+    return (!state.q || M.norm(state.q).split(/\s+/).every((t) => hay.includes(t))) &&
+      (!state.era || w.era === state.era) &&
+      (!state.school || w.philosophy.includes(state.school)) &&
+      (!state.theme || w.themes.includes(state.theme));
+  }
+
+  M.pages.gallery = () => {
+    const eras = Object.fromEntries(Object.entries(M.eras).map(([k, v]) => [k, `${v.name} (${v.years})`]));
+    const active = state.era || state.school || state.theme;
+    return {
+      title: "Галерея",
+      html: `
+      ${M.ui.head("畫廊", "Галерея", "Нажмите на свиток, чтобы открыть рассказ о нём и рассмотреть детали.")}
+      <form class="filters" role="search">
+        <label class="search">Поиск по названию или художнику<input type="search" name="q" value="${M.esc(state.q)}" placeholder="Например: сосна, Ма Юань, 龍" autocomplete="off"></label>
+        <details${active || matchMedia("(min-width: 760px)").matches ? " open" : ""}><summary>Фильтры</summary>
+          <div class="filter-row">${select("era", "Эпоха", eras)}${select("school", "Философия", M.schools)}${select("theme", "Тема", M.themes)}
+          <button type="button" class="btn ghost" data-reset>Сбросить</button></div>
+        </details>
+        <p class="hint">Связь с философскими направлениями — кураторская разметка, а не документально подтверждённый замысел.</p>
+      </form>
+      <p class="count" role="status"></p>
+      <div class="grid" id="results"></div>`,
+      mount(root) {
+        const form = root.querySelector(".filters"), out = root.querySelector("#results"), count = root.querySelector(".count");
+        const render = () => {
+          const found = M.artworks.filter(matches);
+          out.innerHTML = found.length ? found.map(M.ui.card).join("") : `<p class="empty">Ничего не найдено. Измените запрос или сбросьте фильтры.</p>`;
+          count.textContent = `Показано: ${found.length} из ${M.artworks.length}`;
+          M.enhance(out);
+        };
+        form.addEventListener("input", (ev) => { if (ev.target.name) { state[ev.target.name] = ev.target.value; render(); } });
+        form.addEventListener("submit", (ev) => ev.preventDefault());
+        form.querySelector("[data-reset]").addEventListener("click", () => {
+          Object.keys(state).forEach((k) => (state[k] = "")); form.reset();
+          form.querySelectorAll("input, select").forEach((el) => (el.value = "")); render();
+        });
+        render();
+      }
+    };
+  };
+})(window.Museum);
+</script>
+<script>
+(function (M) {
+  const e = M.esc;
+  M.pages.work = (id) => {
+    const w = M.byId(id);
+    if (!w) return null;
+    const artist = w.artistId && M.artistById(w.artistId);
+    const related = M.artworks.filter((o) => o.id !== w.id)
+      .map((o) => [(o.artistId && o.artistId === w.artistId ? 5 : 0) + (o.era === w.era ? 1 : 0) + o.themes.filter((t) => w.themes.includes(t)).length, o])
+      .sort((a, b) => b[0] - a[0]).slice(0, 3).map((p) => p[1].id);
+    const i = M.artworks.indexOf(w), prev = M.artworks[i - 1], next = M.artworks[i + 1];
+    const row = (k, v) => `<dt>${k}</dt><dd>${v}</dd>`;
+    return {
+      title: w.title,
+      html: `
+      <p class="back"><a class="btn ghost" href="#/gallery">← Вернуться к галерее</a></p>
+      <header class="work-head"><h1>${e(w.title)}</h1><p><span lang="zh">${w.original}</span> · ${e(w.english)}</p></header>
+      <figure class="work-view shape-${w.shape}">
+        <span class="rod"></span>
+        <button class="mount" data-open aria-label="Открыть на весь экран">${M.ui.art(w)}</button>
+        <span class="rod"></span>
+        <figcaption><button class="btn" data-open>Смотреть в высоком разрешении</button><button class="btn ghost" data-retry>Загрузить заново</button></figcaption>
+      </figure>
+      <div class="columns">
+        <section>
+          <h2>Историческая информация</h2>
+          <dl>
+            ${row("Название", e(w.title))}
+            ${row("Автор", artist ? `<a href="#/artists/${artist.id}">${e(w.artist)}</a>` : e(w.artist))}
+            ${row("Годы жизни", e(w.life))}
+            ${row("Дата создания", e(w.date))}
+            ${row("Эпоха", `${M.eras[w.era].full} (${M.eras[w.era].years})`)}
+            ${row("Материалы и техника", e(w.medium))}
+            ${row("Размер", e(w.size))}
+            ${row("Хранение", M.museums[w.museum])}
+            ${row("Инвентарный номер", e(w.accession))}
+            ${row("Права", e(w.license))}
+          </dl>
+          <p class="links"><a href="${w.sourceUrl}" target="_blank" rel="noopener">Страница произведения в музее ↗</a>
+          ${w.imageFull ? `<a href="${w.imageFull}" target="_blank" rel="noopener">Файл изображения ↗</a>` : ""}</p>
+        </section>
+        <section>
+          <h2>Описание картины</h2>
+          <h3>Что изображено</h3><p>${e(w.seen)}</p>
+          <h3>Важные детали</h3><p>${e(w.details)}</p>
+          <h3>Символы и образы</h3><p>${e(w.symbols)}</p>
+        </section>
+      </div>
+      <section class="meaning">
+        <h2>Философский смысл</h2>
+        <div class="fact">${M.ui.seal("史")}<div><h3>Что известно по источникам</h3><p>${e(w.fact)}</p></div></div>
+        <div class="reading">${M.ui.seal("意")}<div><h3>Современная интерпретация</h3>
+          <p class="hint">Это возможное прочтение, а не подтверждённый замысел художника.</p>
+          <h4>Идеи</h4><p>${e(w.ideas)}</p>
+          <h4>Связь с учениями</h4><p>${e(w.link)}</p>
+          <h4>Человек и природа</h4><p>${e(w.nature)}</p>
+          <h4>Для современного зрителя</h4><p>${e(w.today)}</p>
+          <p class="tags">${w.philosophy.map((p) => `<a href="#/philosophy/${p}">${M.schools[p]}</a>`).join("")}</p>
+        </div></div>
+      </section>
+      <section><h2>Связанные свитки</h2>${M.ui.grid(related)}</section>
+      <nav class="pager" aria-label="Соседние произведения">
+        ${prev ? `<a href="#/work/${prev.id}">← ${e(prev.title)}</a>` : "<span></span>"}
+        ${next ? `<a href="#/work/${next.id}">${e(next.title)} →</a>` : "<span></span>"}
+      </nav>`,
+      mount(root) {
+        root.querySelectorAll("[data-open]").forEach((b) => b.addEventListener("click", () => M.viewer.open(w)));
+        root.querySelector("[data-retry]").addEventListener("click", () => { M.images.forget(w.id); M.route(); });
+      }
+    };
+  };
+})(window.Museum);
+</script>
+<script>
+(function (M) {
+  const e = M.esc;
+  const block = (a) => {
+    const works = M.artworks.filter((w) => w.artistId === a.id);
+    return `
+    <article class="artist reveal" id="a-${a.id}" data-search="${e(M.norm([a.name, a.zh, a.era, a.id.replace("-", " ")].join(" ")))}">
+      <p class="vertical" lang="zh">${a.zh}</p>
+      <div>
+        <h3>${a.name}</h3>
+        <p class="hint">${a.life} · ${a.era}</p>
+        <p>${a.bio}</p>
+        <p><b>Стиль.</b> ${a.style}</p>
+        <p><b>Известные произведения:</b></p><ul>${a.known.map((k) => `<li>${k}</li>`).join("")}</ul>
+        ${a.note ? `<p class="note">${a.note}</p>` : ""}
+        ${works.length ? `<p class="tags">${works.map((w) => `<a href="#/work/${w.id}">${w.title}</a>`).join("")}</p>` : ""}
+        ${a.links.map(([t, u]) => `<p class="links"><a href="${u}" target="_blank" rel="noopener">${t} ↗</a></p>`).join("")}
+      </div>
+    </article>`;
+  };
+  M.pages.artists = (focus) => ({
+    title: "Художники",
+    focus: focus && "a-" + focus,
+    html: `
+    ${M.ui.head("畫家", "Художники", "Восемь прославленных мастеров и авторы других работ нашей коллекции.")}
+    <form class="filters" role="search"><label class="search">Поиск художника<input type="search" placeholder="Имя по-русски или 漢字" autocomplete="off"></label></form>
+    <p class="empty" hidden>Такой художник не найден.</p>
+    <section data-group><h2>Великие мастера</h2><div class="artists">${M.artists.filter((a) => a.major).map(block).join("")}</div></section>
+    <section data-group><h2>Другие авторы коллекции</h2><div class="artists">${M.artists.filter((a) => !a.major).map(block).join("")}</div></section>`,
+    mount(root) {
+      const form = root.querySelector("form");
+      form.addEventListener("submit", (ev) => ev.preventDefault());
+      form.querySelector("input").addEventListener("input", (ev) => {
+        const q = M.norm(ev.target.value);
+        root.querySelectorAll(".artist").forEach((el) => { el.hidden = !el.dataset.search.includes(q); if (!el.hidden) el.classList.add("visible"); });
+        root.querySelectorAll("[data-group]").forEach((g) => (g.hidden = !g.querySelector(".artist:not([hidden])")));
+        root.querySelector(".empty").hidden = !!root.querySelector(".artist:not([hidden])");
+      });
+    }
+  });
+})(window.Museum);
+</script>
+<script>
+(function (M) {
+  M.pages.philosophy = (focus) => ({
+    title: "Философия", focus: focus && "p-" + focus,
+    html: `
+    ${M.ui.head("思想", "Философия", "Учения в Китае не исключали друг друга: один человек мог быть конфуцианцем на службе и даосом в саду.")}
+    <nav class="tags anchors">${M.philosophy.map((p) => `<a href="#/philosophy/${p.id}">${p.name}</a>`).join("")}<a href="#/philosophy/painting">Даосизм и пейзаж</a></nav>
+    ${M.philosophy.map((p) => `
+      <section class="school reveal" id="p-${p.id}">
+        <h2>${M.ui.seal(p.seal)} ${p.name}</h2>
+        <dl><dt>Основные идеи</dt><dd>${p.ideas}</dd><dt>Представители и тексты</dt><dd>${p.people}</dd><dt>Природа</dt><dd>${p.nature}</dd><dt>Человек</dt><dd>${p.human}</dd></dl>
+        <p class="hint">Примеры для созерцания (подбор куратора):</p>${M.ui.grid(p.works)}
+      </section>`).join("")}
+    <section id="p-painting"><h2>Даосизм и пейзажная живопись</h2>
+      <p>Это ключи для чтения пейзажа. Они не означают, что каждый художник был даосом или сознательно иллюстрировал эти понятия.</p>
+      ${M.daoPainting.map((d) => { const w = M.byId(d.work); return `
+        <div class="idea reveal"><div><b class="idea-zh" lang="zh">${d.zh}</b><h3>${d.title}</h3><p>${d.text}</p></div>${M.ui.card(w)}</div>`; }).join("")}
+    </section>
+    <p class="links"><a href="https://www.metmuseum.org/en/essays/landscape-painting-in-chinese-art" target="_blank" rel="noopener">Для чтения: Метрополитен о китайском пейзаже ↗</a></p>`
+  });
+
+  M.pages.history = () => ({
+    title: "История",
+    html: `
+    ${M.ui.head("歷史", "История", "Как менялась живопись от эпохи к эпохе. Границы дат условны, традиции продолжали жить после смены династий.")}
+    <ol class="timeline">${M.history.map((h) => `
+      <li class="reveal"><p class="years">${h.years}</p><h2>${h.era}: ${h.title}</h2><p>${h.text}</p>
+      ${h.works.length ? M.ui.grid(h.works) : `<p class="note">В нашей коллекции нет проверенных произведений этого периода.</p>`}</li>`).join("")}</ol>`
+  });
+
+  M.pages.about = () => ({
+    title: "О проекте",
+    html: `
+    ${M.ui.head("館記", "О проекте", "Учебный цифровой музей. Он не связан с упомянутыми музеями и не представляет их.")}
+    <section><h2>Источники и права</h2>
+      <p>В галерее только произведения со статусом CC0 / Public Domain. У каждого есть инвентарный номер и ссылка на страницу музея. Метаданные взяты из открытых данных музеев (снимок 29.11.2026), тексты на русском составлены для этого проекта. Интерпретации отделены от сведений каталога.</p>
+      <p class="links">
+        <a href="https://metmuseum.github.io/" target="_blank" rel="noopener">Met Collection API ↗</a>
+        <a href="https://openaccess-api.clevelandart.org/" target="_blank" rel="noopener">Cleveland Open Access API ↗</a></p></section>
+    <section><h2>Проверка коллекции в вашем браузере</h2>
+      <p>Кнопка загружает каждое изображение и показывает, что открылось именно сейчас на этом устройстве.</p>
+      <button class="btn" data-check>Проверить изображения</button>
+      <p class="count" role="status"></p><ul class="check"></ul></section>
+    <section><h2>Все произведения и ссылки</h2>
+      <ul class="sources">${M.artworks.map((w) => `<li><a href="#/work/${w.id}">${w.title}</a> — ${M.museums[w.museum]}, ${w.accession}, ${w.license}. <a href="${w.sourceUrl}" target="_blank" rel="noopener">Источник ↗</a></li>`).join("")}</ul></section>`,
+    mount(root) {
+      const btn = root.querySelector("[data-check]"), out = root.querySelector(".count"), list = root.querySelector(".check");
+      btn.addEventListener("click", async () => {
+        btn.disabled = true; list.innerHTML = "";
+        let ok = 0, n = 0;
+        for (const w of M.artworks) {
+          M.images.forget(w.id);
+          const url = await M.images.resolve(w);
+          n++; if (url) ok++;
+          list.insertAdjacentHTML("beforeend", `<li class="${url ? "good" : "bad"}">${url ? "✓" : "✕"} ${w.title}</li>`);
+          out.textContent = `Проверено ${n} из ${M.artworks.length}. Загружено: ${ok}. Не получено: ${n - ok}.`;
+        }
+        btn.disabled = false;
+      });
+    }
+  });
+})(window.Museum);
+</script>
+<script>
+(function (M) {
+  const main = document.getElementById("main");
+  const nav = document.getElementById("nav");
+  const burger = document.getElementById("burger");
+
+  const reveal = "IntersectionObserver" in window
+    ? new IntersectionObserver((list) => list.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("visible"); reveal.unobserve(en.target); } }), { rootMargin: "0px 0px -5% 0px" })
+    : null;
+
+  M.enhance = (root) => {
+    root.querySelectorAll(".reveal").forEach((el) => (reveal ? reveal.observe(el) : el.classList.add("visible")));
+    M.images.hydrate(root);
+  };
+
+  function menu(open) {
+    nav.classList.toggle("open", open);
+    burger.setAttribute("aria-expanded", String(open));
+  }
+  burger.addEventListener("click", () => menu(!nav.classList.contains("open")));
+  document.addEventListener("keydown", (ev) => { if (ev.key === "Escape") menu(false); });
+  nav.addEventListener("click", (ev) => { if (ev.target.closest("a")) menu(false); });
+
+  let first = true;
+  M.route = () => {
+    const [name = "", arg] = location.hash.replace(/^#\/?/, "").split("/");
+    const key = name || "home";
+    const page = (Object.prototype.hasOwnProperty.call(M.pages, key) && M.pages[key](arg)) || {
+      title: "Не найдено", html: `<section><h1>Такого зала нет</h1><p><a class="btn" href="#/gallery">Вернуться к галерее</a></p></section>` };
+    M.viewer.close(); menu(false);
+    main.innerHTML = `<div class="page">${page.html}</div>`;
+    document.title = `${page.title} — Галерея древних китайских свитков`;
+    nav.querySelectorAll("a").forEach((a) => {
+      const on = a.dataset.page === key || (key === "work" && a.dataset.page === "gallery");
+      on ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current");
+    });
+    if (page.mount) page.mount(main);
+    M.enhance(main);
+    const target = page.focus && document.getElementById(page.focus);
+    if (target) { target.classList.add("visible"); target.scrollIntoView(); }
+    else window.scrollTo(0, 0);
+    if (!first) main.focus({ preventScroll: true });
+    first = false;
+  };
+  window.addEventListener("hashchange", M.route);
+  document.querySelector(".skip").addEventListener("click", (ev) => { ev.preventDefault(); main.focus(); });
+  M.route();
+})(window.Museum);
+</script>
+</body>
+</html>
